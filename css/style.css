@@ -1,0 +1,837 @@
+body{
+    min-width: 1400px;
+    margin: 0 auto;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif
+}
+.heading{
+    display: flex;
+    justify-content: space-around;
+}
+.logo img{
+    width: 180px;
+}
+
+.menu ul{
+    list-style: none;
+    display: flex;
+    gap: 50px;
+    font-size: larger;
+    font-weight: 550;
+    cursor: pointer;
+}
+.menu ul a{
+    text-decoration: none;
+    color: black;
+}
+
+.icons{
+    display: flex;
+    gap: 20px;
+    margin-top: 40px;
+}
+.profile{
+    width: 100px;
+    cursor: pointer;
+}
+.searchbox{
+    display: flex;
+    margin-top: -125px;
+    justify-content: center;
+}
+.searchbox input{
+    padding: 18px;
+    width: 280px;
+    border: 1px solid black;
+    border-radius: 7px;
+}
+.searchbox img{
+    position: relative;
+    left: -35px;
+    top: 15px;
+}
+.searchbox input::placeholder{
+    font-size: large;
+    font-weight: 600;
+    color: black;
+}
+.logo p{
+    animation: blink 1s infinite alternate;
+}
+.menu {
+    position: relative;
+    margin-top: 25px;
+}
+.underline{
+    width: 0px;
+    height: 2px;
+    background-color: royalblue;
+    border-radius: 50px;
+    position: absolute;
+    
+    transition: all 0.3s ease;
+    
+}
+.underline::before,
+.underline::after {
+    content: "";
+    position: absolute;
+    top: -3px;
+    width: 8px;
+    height: 8px;
+    background: #2979ff;
+    border-radius: 50%;
+}
+.underline::before {
+    left: -5px;
+}
+
+.underline::after {
+    right: -5px;
+}
+.menu a.active{
+    color: #2979ff;
+    font-weight: bold;
+}
+
+
+.explore{
+    display: flex;
+    justify-content: space-around;
+    margin-top: 150px;
+}
+.explore button{
+    border: none;
+    background-color: #2979ff;
+    color: white;
+    font-size: larger;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.4);
+    border-radius: 10px;
+}
+.explore img{
+    width: 150px;
+}
+.enquiry{
+    display: flex;
+    margin-top: 100px;
+    justify-content: space-around;
+    border: 2px solid black;
+    padding: 25px;
+}
+.earpods img{
+    width: 550px;
+    height: 380px;
+}
+.magic{
+    font-size: 30px;
+    color: #2979ff;
+    font-weight: 550;
+}
+.pods{
+      font-size: x-large;
+    color: black;
+    font-weight: 500;
+}
+.airone img{
+    width: 250px;
+    border-radius: 10px;
+}
+.airone p{
+    text-align: center;
+    font-size: large;
+    font-weight: 600;
+}
+.apple{
+    display: flex;
+    justify-content: space-around;
+}
+.big{
+    display: flex;
+    justify-content: space-evenly;
+}
+.carts button{
+    background-color: #2979ff;
+    color: white;
+    font-size: larger;
+    border: none;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.4);
+}
+.carts{
+    display: flex;
+    justify-content: space-evenly;
+}
+.whitepod{
+    width: 250px;
+    padding-left: 70px;
+}
+.carts img{
+    width: 50px;
+}
+.coming{
+    display: flex;
+    flex-wrap: nowrap;
+    justify-content: space-around;
+    gap: 50px;
+    overflow-x: auto;
+    margin: 95px;
+}
+.coming::-webkit-scrollbar{
+    display: none;
+}
+.soon{
+    border: 2px solid black;
+    line-height: 0.5;
+    padding: 5px;
+     flex: 0 0 auto;          /* each card keeps its width */
+    width: 380px;  
+
+}
+.soon p{
+    font-size: large;
+    font-weight: 600;
+}
+.drops{
+    display: flex;
+    justify-content: space-between;
+}
+.down{
+    width: 700px;
+    border: 2px dotted black;
+    padding: 5px 120px;
+}
+.asked{
+    padding-left: 250px;
+}
+.whatsapp{
+    display: flex;
+    justify-content: end;
+    gap: 25px;
+    padding: 15px;
+}
+.firstfoot{
+    display: flex;
+    justify-content: space-evenly;
+}
+.unordered{
+    display: flex;
+    gap: 20px;
+}
+.unordered ul{
+    list-style: none;
+}
+footer{
+    margin-top: 50px;
+    background-color: #2979ff;
+    color: white;
+    font-size: large
+}
+.unordered ul li{
+    padding: 10px;
+}
+.logo .logopara{
+    animation: november 1s infinite alternate;
+}
+.bango{
+    display: flex;
+    justify-content: space-around;
+    margin-top: 70px;
+    border: 2px solid black;
+
+}
+.bangofirst img{
+    width: 700px;
+    height: 500px;
+}
+.bangosecond img{
+    width: 700px;
+    height: 500px;
+}
+.discover{
+    display: flex;
+    justify-content: center;
+    gap: 100px;
+    margin-top: 100px;
+}
+.girl img{
+    width: 500px;
+    height: 500px;
+    border-radius: 15px;
+}
+.showcase{
+    display: flex;
+    justify-content: space-evenly;
+     margin-top: 50px;
+}
+.lifestyle p{
+    font-size: 25px;  
+}
+.lifestyle{
+    margin-top: 100px;
+}
+.review{
+    display: flex;
+    justify-content: space-around;
+}
+.stars{
+    font-size: x-large;
+    color: #2979ff;
+    margin-top: 150px;
+}
+.buying{
+    display: flex;
+    justify-content: center;
+    gap: 100px;
+    margin-top: 100px;
+}
+.purchase img{
+    width: 400px;
+    height: 400px;
+}
+.purchase{
+    font-size: larger;
+}
+.guide{
+    font-size: larger;
+    font-weight: 600;
+}
+.noise{
+    display: flex;
+    margin-top: 200px;
+    justify-content: space-around;
+}
+.fits img{
+    width: 300px;
+}
+.fits{
+    margin-top: -150px;
+}
+.contacts{
+  
+    padding-left: 220px;
+}
+.us{
+    border: 1px solid black;
+    display: flex;
+    width: 1000px;
+    gap: 70px;
+}
+.contacts img{
+    width: 250px;
+}
+.contacts p{
+    font-size: 25px;
+}
+.socialicons{
+    display: flex;
+    gap: 100px;
+    padding-left: 35px;
+}
+.socialmedia{
+    display: flex;
+    gap: 10px;
+}
+.support{
+    display: flex;
+    justify-content: space-around;
+    font-size: 25px;
+    margin-top: 50px;
+}
+.requests{
+    font-size: larger;
+    padding: 10px;
+    text-align: center;
+    font-weight: 550;
+    margin-top: 50px;
+}
+.forms{
+    border: 2px solid black;
+    padding: 15px;
+    width: 420px;
+    padding-left: 25px;
+}
+.forms input{
+    width: 250px;
+    height: 35px;
+    border-radius: 10px;
+    border: 2px solid black;
+}
+.forms textarea{
+     border: 2px solid black;
+     border-radius: 10px;
+}
+.forms button{
+    border: none;
+    padding: 15px;
+    background-color: #2979ff;
+    color: white;
+    font-weight: 550;
+    border-radius: 10px;
+}
+.btn{
+    text-align: right;
+}
+.technology img{
+    width: 100%;
+}
+tbody td img{
+    width: 150px;
+}
+table{
+    margin-top: 70px;
+    border-collapse: collapse;
+    margin-left: 150px;
+}
+td,th{
+    padding: 35px;
+    font-size: 20px;
+}
+thead tr{
+    border: 2px solid black;
+}
+tbody tr td button{
+    background-color: #2979ff;
+    border: none;
+    color: white;
+    font-weight: 550;
+    padding: 15px;
+    border-radius: 10px;
+}
+.tablebtn{
+    border: 1px solid black;
+    background-color: white;
+    color: black;
+}
+.tableproduct{
+    margin-left: 300px;
+}
+.tableproduct th,
+.tableproduct td{
+    padding: 35px;
+    width: 150px;
+}
+
+.qtn button{
+    width: 40px;
+    height: 35px;
+    border: none;
+    background: white;
+    font-size: 20px;
+    cursor: pointer;
+    color: black;
+}
+.qtn span{
+    width:40px;
+    text-align: center;
+    font-size: 20px;
+}
+.qtn{
+    
+    border-radius: 11px;
+    display: flex;
+    align-items: center;
+    border: 2px solid black;
+    overflow: hidden;
+    width: 120px;
+}
+.coupon button{
+    background-color: #2979ff;
+    color: white;
+    width: 150px;
+    height: 50px;
+    border: none;
+    border-radius: 15px;
+    font-weight: 550;
+    font-size: large;
+}
+.codebtn{
+    margin-top: 100px;
+      
+}
+.checkout{
+    display: flex;
+    justify-content: space-around;
+    border: 1px solid black;
+
+}
+.checkout img{
+    width: 400px;
+    height: 400px;
+    margin-top: 7px;
+}
+.summary{
+    width: 400px;
+    border: 2px solid black;
+    padding: 5px;
+    border-radius: 11px;
+}
+.orders{
+    display: flex;
+    gap: 10px;
+    justify-content: center;
+    font-size: large;
+    font-weight: 550;
+}
+.coupon{
+    display: flex;
+    gap: 70px;
+    justify-content: center;
+}
+.total{
+    display: flex;
+    justify-content: space-around;
+     font-size: large;
+    font-weight: 550;
+}
+form{
+    padding-left: 250px;
+}
+.country{
+    display: flex;
+    justify-content: center;
+    gap: 250px;
+    margin-top: 50px;
+     border: 2px solid black;
+     width: 1000px;
+     padding: 15px;
+}
+.country input{
+    padding: 11px;
+    border-radius: 11px;
+    border: 1px solid black;
+    font-size: larger;
+}
+.country label{
+    font-size: larger;
+    font-weight: 550;
+}
+
+.tracking{
+    display: flex;
+    justify-content: space-around;
+    background-color: #2979ff;
+    color: white;
+    font-size: 20px;
+    width: 1100px;
+}
+.boat{
+    text-align: left;
+}
+.tracking p{
+    text-align: right;
+}
+.ordertracking{
+    display: flex;
+    gap: 100px;
+    padding-left: 350px;
+}
+.expected{
+    display: flex;
+    gap: 100px;
+    font-size: large;
+    font-weight: 550;
+    padding-left: 320px;
+}
+.tracks{
+    display: flex;
+    font-size: x-large;
+    color: #2979ff;
+    justify-content: space-around;
+}
+.trackbtn button{
+    padding: 15px;
+    background-color: #2979ff;
+    color: white;
+    font-size: larger;
+    font-weight: 600;
+    border: none;
+    border-radius: 11px;
+}
+.trackbtn{
+    text-align: center;
+    padding-left: 650px;
+}
+.shipping{
+    padding-left: 200px;
+}
+.ticking{
+    position: relative;
+}
+.tick{
+    position: absolute;
+    left: 610px;
+    top: 490px;
+    z-index: 9999;
+}
+.tickone{
+     position: absolute;
+    left: 370px;
+    top: 490px;
+    z-index: 9999;
+}
+.ordertracking p{
+    font-size: large;
+    font-weight: 550;
+}
+.expected p{
+    text-align: center;
+}
+.airpods{
+    border: 2px solid black;
+    margin-left: 370px;
+}
+.personal{
+    display: flex;
+    justify-content: center;
+    margin-top: 100px;
+}
+.june{
+    border: 2px solid black;
+}
+.firstname{
+    display: flex;
+    gap: 25px;
+}
+.info .btn{
+    width: 400px;
+    height: 90px;
+    margin-bottom: 25px;
+    background-color: #2979ff;
+    color: white;
+    font-size: 25px;
+    border: none;
+    text-align: center;
+}
+.info button{
+    width: 400px;
+    height: 90px;
+    margin-bottom: 25px;
+    font-size: 25px;
+    border: none;
+    text-align: center;
+    border: 2px solid black;
+    border-radius: 11px;
+}
+.mail button{
+    width: 400px;
+    height: 50px;
+    margin-bottom: 25px;
+    font-size: 25px;
+    border: none;
+    text-align: center;
+    border: 2px solid black;
+    border-radius: 11px;
+}
+.lastname input{
+    width: 250px;
+    height: 50px;
+    margin-bottom: 15px;
+    border-radius: 11px;
+    border: 2px solid black;
+}
+.lastname label{
+    font-size: large;
+    font-weight: 550;
+}
+.mini input{
+    width: 500px;
+}
+.mini button{
+    width: 250px;
+    padding: 11px;
+    border-radius: 11px;
+    border: none;background-color: #2979ff;
+    color: white;
+    font-size: larger;
+}
+.manager{
+    display: flex;
+    justify-content: center;
+    margin-top: 100px;
+}
+.forgot button{
+    width: 350px;
+    padding: 20px;
+    border-radius: 11px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.4);
+    font-size: 25px;
+}
+.pass input{
+    width: 350px;
+    padding: 15px;
+    border-radius: 11px;
+    border: 2px solid black;
+}
+.pass label{
+    font-size: larger;
+}
+.pass button{
+    padding: 15px;
+    border-radius: 11px;
+    border: 1px solid black;
+    background-color: #2979ff;
+    color: white;
+    border: none;
+    font-size: 20px;
+}
+.logout{
+    display: flex;
+    justify-content: center;
+    gap: 300px;
+    margin-top: 100px;
+}
+.logbtn{
+    padding-left: 100px;
+}
+.filter{
+    display: flex;
+    justify-content: space-around;
+    background-color: #2979ff;
+    color: white;
+    padding: 14px;
+    font-size: larger;
+    display: none;
+    position: absolute;
+    width: 100%;
+}
+.types button{
+    color: #2979ff;
+    font-size: 15px;
+    border: none;
+    padding: 11px;
+    cursor: pointer;
+    border-radius: 11px;
+}
+.types button a{
+    text-decoration: none;
+    color: royalblue;
+    font-size: 25px;
+}
+.google{
+    border: 2px solid black;
+    color: white;
+    background-color: #2979ff;
+    width: 350px;
+    padding: 20px;
+    text-align: center;
+    display: none;
+    position: absolute;
+    top: 800px;
+    left: 500px;
+}
+.google button{
+    border: none;
+    width: 100px;
+    padding: 7px;
+    color: #2979ff;
+    font-size: 20px;
+}
+.gpay{
+    border: 2px solid black;
+    color: white;
+    background-color: #2979ff;
+    width: 450px;
+    padding: 40px;
+    text-align: left;
+    position: absolute;
+    display: flex;
+    gap: 50px;
+    top: 800px;
+    left: 500px;
+    display: none;
+}
+.gpay button{
+     border: none;
+    width: 100px;
+    padding: 7px;
+    color: #2979ff;
+    font-size: 20px;
+}
+.green{
+    width: 480px;
+    background-color: #2979ff;
+    color: white;
+    text-align: center;
+    padding: 30px;
+    font-size: 25px;
+    height: 280px;
+    position: absolute;
+    top: 800px;
+    left: 500px;
+    display: none;
+}
+.dropdown{
+    position: absolute;
+    width: 300px;
+    font-size: 20px;
+    padding: 11px;
+    height: 50px;
+    top: 125px;
+    left: 1000px;
+    display: none;
+}
+.paragraph p{
+    background-color: #2979ff;   /* Blue bar */
+    padding: 2px 2px;         /* Space between boxes */
+    border-radius: 4px;
+    color: white;
+}
+.paragraph{
+    background-color: white;
+}
+.two{
+    display: flex;
+    justify-content: center;
+    margin-top: 100px;
+}
+.four img{
+    width: 700px;
+    height: 500px;
+    
+}
+.five img{
+    width: 700px;
+    height: 500px;
+}
+.explore a{
+    text-decoration: none;
+    color: white;
+}
+.explore p a{
+    color: black;
+}
+.carts button a{
+    text-decoration: none;
+    color: white;
+}
+.paragraph p a{
+    text-decoration: none;
+    color: white;
+    cursor: pointer;
+}
+.bags{
+    width: 600px;
+    background-color: #2979ff;
+    color: white;
+    position: absolute;
+    left: 400px;
+    top: 100px;
+    z-index: 999;
+    display: none;
+}
+.bags ul li{
+      line-height: 0.1;
+}
+@keyframes november{
+    0%{
+        color: white;
+    }100%{
+        color: black;
+    }
+}
+@keyframes blink{
+    0%{
+        color: black;
+    }100%{
+        color: royalblue;
+    }
+}
